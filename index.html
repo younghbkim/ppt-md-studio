@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPT MD Studio</title>
+  <meta name="description" content="파워포인트 슬라이드 스타일 & MD 템플릿 관리 시스템" />
+  
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/tabler-icons.min.css" />
+  
+  <!-- Pretendard for Korean -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/main.css" />
+  
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2386BC25'/%3E%3Ctext x='50%25' y='52%25' font-family='Arial' font-size='14' font-weight='bold' text-anchor='middle' dominant-baseline='middle' fill='white'%3EMD%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-title">
+        <h1>
+          <span class="accent-bar"></span>
+          PPT MD Studio
+        </h1>
+        <div class="header-subtitle">
+          파워포인트 슬라이드 스타일 & MD 템플릿 관리 · 
+          <span id="connection-status" class="connection-status">
+            <span class="connection-dot"></span><span>로딩 중...</span>
+          </span>
+        </div>
+      </div>
+      
+      <div class="header-actions">
+        <button class="btn btn-sm" id="btn-claude-analyze" title="이미지에서 스타일 추출">
+          <i class="ti ti-wand"></i> Claude 분석
+        </button>
+        <button class="btn btn-sm btn-primary" id="btn-add-style" title="새 스타일 추가">
+          <i class="ti ti-plus"></i> 새 스타일
+        </button>
+        <button class="theme-toggle" id="btn-theme" title="테마 전환" aria-label="테마 전환">
+          <i class="ti ti-moon"></i>
+        </button>
+        <button class="theme-toggle" id="btn-settings" title="설정" aria-label="설정">
+          <i class="ti ti-settings"></i>
+        </button>
+      </div>
+    </header>
+    
+    <!-- Filter bar (전체 갤러리에서만 표시) -->
+    <div class="filter-bar" id="filter-bar"></div>
+    
+    <!-- Main content (gallery / detail) -->
+    <main id="main-content"></main>
+    
+  </div>
+  
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
